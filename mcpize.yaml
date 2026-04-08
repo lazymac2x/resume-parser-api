@@ -1,0 +1,6 @@
+name: resume-parser-api
+description: "이력서/채용공고 텍스트에서 스킬, 경력, 학력 등 구조화 데이터 추출 + 매칭 점수 산출"
+version: 1
+runtime: typescript
+entry: src/index.js
+mcpPath: /mcp
